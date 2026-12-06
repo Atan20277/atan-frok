@@ -3,7 +3,7 @@
   "name": "Atan FroK",
   "id": "atan-frok",
   "version": "${version}",
-  "description": "Atan FroK - Fabric utility mod for Minecraft 1.21.11 (GPL-3.0 fork of Meteor Client).",
+  "description": "Atan FroK - Fabric utility mod for Minecraft 1.21.11.",
   "authors": [
     "Atan20277",
     "MineGame159",
@@ -42,7 +42,7 @@
     "atan-frok:commit": "${commit}",
     "modmenu": {
       "links": {
-        "modmenu.discord": "https://github.com/Atan20277/atan-frok"
+        "modmenu.issues": "https://github.com/Atan20277/atan-frok/issues"
       }
     },
     "badoptimizations:cache_hooks": {
