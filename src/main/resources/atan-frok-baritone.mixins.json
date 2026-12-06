@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.atan.frok.mixin.baritone",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.atan.frok.MixinPlugin",
+  "client": [
+    "ComeCommandMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

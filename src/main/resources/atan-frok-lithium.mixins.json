@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "package": "com.atan.frok.mixin.lithium",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.atan.frok.MixinPlugin",
+  "client": [
+    "ChunkAwareBlockCollisionSweeperMixin",
+    "LithiumEntityCollisionsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

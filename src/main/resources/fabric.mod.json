@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "name": "Atan FroK",
+  "id": "atan-frok",
+  "version": "${version}",
+  "description": "Atan FroK - Fabric utility mod for Minecraft 1.21.11 (GPL-3.0 fork of Meteor Client).",
+  "authors": [
+    "Atan20277",
+    "MineGame159",
+    "squidoodly",
+    "seasnail"
+  ],
+  "contact": {
+    "homepage": "https://atan20277.github.io/atan-frok",
+    "issues": "https://github.com/Atan20277/atan-frok/issues",
+    "sources": "https://github.com/Atan20277/atan-frok",
+    "discord": "https://github.com/Atan20277/atan-frok"
+  },
+  "license": "GPL-3.0",
+  "icon": "assets/atan-frok/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.atan.frok.AtanClient"
+    ],
+    "modmenu": [
+      "com.atan.frok.modintegration.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "atan-frok.mixins.json",
+    "atan-frok-baritone.mixins.json",
+    "atan-frok-indigo.mixins.json",
+    "atan-frok-sodium.mixins.json",
+    "atan-frok-lithium.mixins.json",
+    "atan-frok-viafabricplus.mixins.json"
+  ],
+  "accessWidener": "atan-frok.accesswidener",
+  "custom": {
+    "atan-frok:build_number": "${build_number}",
+    "atan-frok:color": "145,61,226",
+    "atan-frok:commit": "${commit}",
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://github.com/Atan20277/atan-frok"
+      }
+    },
+    "badoptimizations:cache_hooks": {
+      "lightmap": "com.atan.frok.modintegration.BadOptimizationsHook"
+    }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["${minecraft_version}"],
+    "fabricloader": ">=${loader_version}"
+  },
+  "breaks": {
+    "optifabric": "*",
+    "feather": "*",
+    "origins": "*",
+    "sodium": "<0.8.7",
+    "morechathistory": "*",
+    "lithium": "<0.21.3"
+  }
+}
